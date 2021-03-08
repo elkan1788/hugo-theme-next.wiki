@@ -1,6 +1,6 @@
 ## Welcome | 欢迎
 
-- [Thanks for your attention | 感谢关注](https://github.com/elkan1788/hugo-theme-next/wiki/Welcome-to-Hugo's-NexT-theme.)
+- [Thanks for your attention](https://github.com/elkan1788/hugo-theme-next/wiki/Welcome-to-Hugo's-NexT-theme.) | 感谢关注
 
 
 ## Introduce | 介绍
