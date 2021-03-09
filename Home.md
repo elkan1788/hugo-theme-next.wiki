@@ -1,35 +1,43 @@
 Welcome to the hugo-theme-next wiki!
 
-## Welcome | 欢迎
+## 欢迎 | Welcome
 
-- [Thanks for your attention | 感谢关注](https://github.com/elkan1788/hugo-theme-next/wiki/Welcome-to-Hugo's-NexT-theme.)
+- [感谢关注](https://github.com/elkan1788/hugo-theme-next/wiki/%E6%AC%A2%E8%BF%8E) | [Thanks for your attention](https://github.com/elkan1788/hugo-theme-next/wiki/Welcome-to-Hugo's-NexT-theme.)
 
 
-## Introduce | 介绍
+## 介绍 | Introduce
 
-- Preview
-- Directory Struct
+- 预览 | Preview
+- 仓库目录说明 | Repo's Directory
 
-## Installation & Tutorial | 安装与预览
+## 安装指南 | Installation
 
-- Clone or Download theme
-- Run on localhost
+- 创建站点 | New Site
+- 下载主题 | Download Theme
+- 本地运行 | Run on local
 
-## Configuration | 配置文件
+## 配置文件 | Configuration
 
-- `config.toml` Settings
-- `params.toml` Settings
-- `menus.toml` Settings
+- 目录结构 | Directory
+- `config.toml` 配置 | `config.toml` Settings
+- `params.toml` 配置 | `params.toml` Settings
+- `menus.toml` 配置 | `menus.toml` Settings
 
-## Plugins | 插件
+## 插件 | Plugins
 
-- BShare
-- LiveRe Comment
-- Valine Comment
-- Revolver Map
-- DaoVoice IM
+- Bshare分享 | BShare
+- 在线评论 | LiveRe Comment
+- Valine评论 | Valine Comment
+- 3D地图 | Revolver Map
+- DaoVoice在线交流 | DaoVoice IM
 
-## Posts | 写文章
+## 写文章 | Post
 
-- Article Head
-- Multi Language
+- 文章状况 | Article Head
+- 多语言版本 | Multi Language
+
+## 自动化部署 | Auto Deploy
+
+- 注册Travis-ci | Sing up Travis-ci
+- 编写脚本 | Edit script
+- 发布 | Deploy
